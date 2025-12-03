@@ -1,5 +1,5 @@
 import { test, expect } from "vitest";
-import decodeEscapes from "../src/";
+import decodeEscapes from "../src";
 
 test("usual escape sequences", () => {
   expect(decodeEscapes("---\\0---")).toBe("---\0---");
